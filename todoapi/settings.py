@@ -102,7 +102,7 @@ SIMPLE_JWT = {
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'NAME': '/app/db_data/db.sqlite3', # This is the folder covered by your bridge
     }
 }
 
